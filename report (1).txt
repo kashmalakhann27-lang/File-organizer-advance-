@@ -1,0 +1,29 @@
+==================================================
+           FILE ORGANIZER SUMMARY REPORT
+==================================================
+Source Folder:      sample_files
+Destination Folder: organized_files
+Total Files Processed: 12
+
+Files per Category:
+   - Images: 2
+   - Others: 4
+   - Documents: 5
+   - PDFs: 1
+
+List of Moved Files:
+   - photo2.png -> Images/
+   - song.mp3 -> Others/
+   - slides.pptx -> Documents/
+   - archive.zip -> Others/
+   - budget.xlsx -> Documents/
+   - report.docx -> Documents/
+   - data.csv -> Documents/
+   - movie.mp4 -> Others/
+   - notes.txt -> Documents/
+   - photo1.jpg -> Images/
+   - script.py -> Others/
+   - resume.pdf -> PDFs/
+
+Timestamp of Execution: 2026-08-08 19:39:01
+==================================================
